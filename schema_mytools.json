@@ -1,0 +1,252 @@
+[
+  {
+    "mode": "NULLABLE",
+    "name": "SERVIDOR",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "TRAMO",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "NUMEROTRAMO",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "SECUENCIA",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VIAJE_POBLACION_ORIGEN_ID",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VIAJE_POBLACION_DESTINO_ID",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VIAJE_POBLACION_ORIGEN",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VIAJE_POBLACION_DESTINO",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VIAJE_VIA",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VIAJE_FECHA",
+    "type": "DATETIME"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "FOLIO",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VENTA_FECHAHORA",
+    "type": "DATETIME"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VENTA_POBLACION_ORIGEN_ID",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VENTA_POBLACION_DESTINO_ID",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VENTA_POBLACION_ORIGEN",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VENTA_POBLACION_DESTINO",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "OPERADOR_ID",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "OPERADOR_NOMBRE",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "TIPO_VENTA_ID",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "TIPO_VENTA_CLAVE",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "TIPO_VENTA_DESCRIPCION",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "DESCUENTO_ID",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "DESCUENTO_CLAVE",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "DESCUENTO_DESCRIPCION",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "DESCUENTO_PORCENTAJE",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "IMPORTE",
+    "type": "FLOAT"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "BASE",
+    "type": "FLOAT"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "IVA",
+    "type": "FLOAT"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VENTA_DIA",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VENTA_MES",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VENTA_ANIO",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VENTA_HORA",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VENTA_MINUTE",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VENTA_SEMANA",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VENTA_DIA_SEMANA_ID",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VIAJE_DIA",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VIAJE_MES",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VIAJE_ANIO",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VIAJE_HORA",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VIAJE_MINUTE",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VIAJE_SEMANA",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VIAJE_DIA_SEMANA_ID",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VENTA_FECHA_DATE",
+    "type": "DATE"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VIAJE_FECHA_DATE",
+    "type": "DATE"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "AUTOBUS",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "VIA_DESCRIPCION",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "TRAMO_ORIGEN_SECUENCIA",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "TRAMO_ORIGEN_KILOMETROS",
+    "type": "FLOAT"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "TRAMO_DESTINO_SECUENCIA",
+    "type": "INTEGER"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "TRAMO_DESTINO_KILOMETROS",
+    "type": "FLOAT"
+  }
+]
